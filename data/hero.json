@@ -1,0 +1,26 @@
+{
+  "greeting": "Hello, I'm",
+  "name": "John Doe",
+  "roles": [
+    "Full-Stack Developer & UI/UX Enthusiast",
+    "JavaScript Developer & Open Source Contributor",
+    "Cloud & DevOps Enthusiast"
+  ],
+  "tagline": "Building elegant solutions and crafting seamless digital experiences with clean code and creative thinking.",
+  "ctaPrimary": { "text": "View Projects", "href": "#projects" },
+  "ctaSecondary": { "text": "Get Resume", "href": "#contact" },
+  "codeSnippet": {
+    "filename": "developer.js",
+    "code": "const profile = {\n    name: 'John Doe',\n    title: 'Full-Stack Developer',\n    skills: [\n        'React', 'Node.js', 'TypeScript',\n        'Python', 'Docker', 'AWS',\n        'PostgreSQL', 'GraphQL', 'Git'\n    ],\n    hardWorker: true,\n    quickLearner: true,\n    problemSolver: true,\n    yearsOfExperience: 5,\n    hireable: function() {\n        return (\n            this.hardWorker &&\n            this.problemSolver &&\n            this.skills.length >= 5\n        );\n    }\n};"
+  },
+  "floatingBadges": [
+    { "text": "UI Magic", "color": "purple" },
+    { "text": "Clean Code", "color": "blue" },
+    { "text": "Innovation", "color": "amber" }
+  ],
+  "socialLinks": {
+    "github": "https://github.com",
+    "linkedin": "https://linkedin.com",
+    "email": "john@example.com"
+  }
+}

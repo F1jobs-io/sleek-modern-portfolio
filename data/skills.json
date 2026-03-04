@@ -1,0 +1,55 @@
+{
+  "heading": "Skills & Technologies",
+  "categories": [
+    {
+      "name": "Frontend Development",
+      "color": "#60a5fa",
+      "icon": "code",
+      "skills": [
+        { "name": "React", "level": 90 },
+        { "name": "TypeScript", "level": 85 },
+        { "name": "Next.js", "level": 80 },
+        { "name": "Tailwind CSS", "level": 92 },
+        { "name": "HTML5 / CSS3", "level": 95 },
+        { "name": "Vue.js", "level": 70 }
+      ]
+    },
+    {
+      "name": "Backend Development",
+      "color": "#34d399",
+      "icon": "server",
+      "skills": [
+        { "name": "Node.js", "level": 88 },
+        { "name": "Python", "level": 75 },
+        { "name": "PostgreSQL", "level": 82 },
+        { "name": "MongoDB", "level": 78 },
+        { "name": "REST APIs", "level": 90 },
+        { "name": "GraphQL", "level": 72 }
+      ]
+    },
+    {
+      "name": "Cloud & DevOps",
+      "color": "#f97316",
+      "icon": "cloud",
+      "skills": [
+        { "name": "AWS", "level": 70 },
+        { "name": "Docker", "level": 78 },
+        { "name": "CI/CD", "level": 80 },
+        { "name": "Linux", "level": 75 },
+        { "name": "Git", "level": 92 },
+        { "name": "Kubernetes", "level": 60 }
+      ]
+    },
+    {
+      "name": "UI/UX Design",
+      "color": "#a78bfa",
+      "icon": "palette",
+      "skills": [
+        { "name": "Figma", "level": 80 },
+        { "name": "Responsive Design", "level": 92 },
+        { "name": "Wireframing", "level": 75 },
+        { "name": "Prototyping", "level": 70 }
+      ]
+    }
+  ]
+}

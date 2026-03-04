@@ -1,0 +1,41 @@
+{
+  "heading": "Featured Projects",
+  "projects": [
+    {
+      "name": "E-Commerce Platform",
+      "description": "A full-stack e-commerce platform with real-time inventory, payment processing, and an admin dashboard built with React and Node.js.",
+      "technologies": ["React", "Node.js", "PostgreSQL", "Stripe"],
+      "imageUrl": "",
+      "liveUrl": "https://example.com",
+      "githubUrl": "https://github.com",
+      "color": "#5196fd"
+    },
+    {
+      "name": "Task Management App",
+      "description": "A collaborative project management tool with real-time updates, drag-and-drop boards, and team analytics.",
+      "technologies": ["Next.js", "TypeScript", "Prisma", "WebSocket"],
+      "imageUrl": "",
+      "liveUrl": "https://example.com",
+      "githubUrl": "https://github.com",
+      "color": "#8f89ff"
+    },
+    {
+      "name": "AI Chat Interface",
+      "description": "A modern AI-powered chat application with streaming responses, conversation history, and multi-model support.",
+      "technologies": ["React", "Python", "FastAPI", "OpenAI"],
+      "imageUrl": "",
+      "liveUrl": "https://example.com",
+      "githubUrl": "https://github.com",
+      "color": "#34d399"
+    },
+    {
+      "name": "Developer Portfolio",
+      "description": "A sleek, data-driven portfolio template with animated sections, dark theme, and JSON-powered content management.",
+      "technologies": ["HTML", "CSS", "JavaScript", "JSON"],
+      "imageUrl": "",
+      "liveUrl": "https://example.com",
+      "githubUrl": "https://github.com",
+      "color": "#ed649e"
+    }
+  ]
+}

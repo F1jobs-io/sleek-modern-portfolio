@@ -1,0 +1,10 @@
+{
+  "copyright": "John Doe",
+  "year": "2026",
+  "tagline": "Crafting digital experiences with passion and precision.",
+  "links": [
+    { "label": "GitHub", "url": "https://github.com", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://linkedin.com", "icon": "linkedin" },
+    { "label": "Email", "url": "mailto:john@example.com", "icon": "email" }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "heading": "Educational Journey",
+  "subtitle": "Discover how academic excellence shapes innovative thinking and professional growth.",
+  "entries": [
+    {
+      "degree": "Bachelor of Science in Computer Science",
+      "institution": "State University",
+      "field": "Computer Science",
+      "startDate": "2015",
+      "endDate": "2019",
+      "gpa": "3.8",
+      "description": "Focused on software engineering, algorithms, and data structures with emphasis on practical application development.",
+      "achievements": ["Dean's List", "GPA: 3.8/4.0"],
+      "skills": ["Algorithms", "Data Structures", "Software Engineering", "Machine Learning"]
+    },
+    {
+      "degree": "Full-Stack Web Development Certificate",
+      "institution": "Tech Bootcamp",
+      "field": "Web Development",
+      "startDate": "2019",
+      "endDate": "2019",
+      "gpa": "",
+      "description": "Intensive program covering modern web development technologies and agile methodologies.",
+      "achievements": ["Top Graduate", "Capstone Project Award"],
+      "skills": ["React", "Node.js", "MongoDB", "Agile"]
+    }
+  ],
+  "certifications": [
+    "AWS Certified Solutions Architect",
+    "Google Cloud Professional Developer"
+  ]
+}

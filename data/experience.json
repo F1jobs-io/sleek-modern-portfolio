@@ -1,0 +1,48 @@
+{
+  "heading": "Professional Journey",
+  "subtitle": "Transforming ideas into digital reality, one project at a time",
+  "positions": [
+    {
+      "title": "Senior Frontend Developer",
+      "company": "Tech Corp",
+      "location": "San Francisco, CA",
+      "startDate": "2022",
+      "endDate": "Present",
+      "description": "Leading frontend architecture and building scalable component systems with React and TypeScript.",
+      "achievements": [
+        "Reduced page load times by 40%",
+        "Led migration to TypeScript",
+        "Mentored 3 junior developers"
+      ],
+      "technologies": ["React", "TypeScript", "GraphQL"]
+    },
+    {
+      "title": "Full-Stack Developer",
+      "company": "StartupXYZ",
+      "location": "Remote",
+      "startDate": "2020",
+      "endDate": "2022",
+      "description": "Designed and implemented RESTful APIs and responsive web applications for SaaS products.",
+      "achievements": [
+        "Built microservices architecture",
+        "Improved API response times by 60%",
+        "Implemented CI/CD pipelines"
+      ],
+      "technologies": ["Node.js", "React", "PostgreSQL"]
+    },
+    {
+      "title": "Junior Developer",
+      "company": "WebAgency",
+      "location": "New York, NY",
+      "startDate": "2019",
+      "endDate": "2020",
+      "description": "Assisted in building and optimizing user interfaces with a focus on responsive and interactive designs.",
+      "achievements": [
+        "Delivered 15+ client websites",
+        "Introduced automated testing",
+        "Reduced CSS bundle size by 35%"
+      ],
+      "technologies": ["JavaScript", "CSS", "WordPress"]
+    }
+  ]
+}
